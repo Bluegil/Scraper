@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Submission Example</title>
+</head>
+<body>
+  <form id="myForm" onsubmit="return validateForm(event)">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name"><br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email"><br><br>
+    <input type="submit" value="Submit">
+  </form>
+
+  <div id="message" role="status" aria-live="polite" style="margin-top:10px"></div>
+
+  <script>
+    function validateForm(event) {
+      const msg = document.getElementById('message');
+      // Retrieve form values
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+
+      // Perform validation (for example, checking if fields are filled)
+      if (name === '' || email === '') {
+        // Stop submission when validation fails
+        event.preventDefault();
+        msg.textContent = 'Please fill in all fields.';
+        msg.style.color = 'crimson';
+        return false;
+      }
+
+      // Show success message and allow submission
+      msg.textContent = 'Form submitted successfully!';
+      msg.style.color = 'green';
+      return true;
+    }
+  </script>
+</body>
+</html>
