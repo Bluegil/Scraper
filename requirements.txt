@@ -1,0 +1,97 @@
+# ============================================
+# CORE WEB SCRAPING
+# ============================================
+selenium>=4.0.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+requests>=2.31.0
+undetected-chromedriver>=3.5.0
+webdriver-manager>=4.0.0
+
+# ============================================
+# DATA PROCESSING & ANALYSIS
+# ============================================
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0  # For Excel support
+
+# ============================================
+# AI & NLP
+# ============================================
+# FinBERT (Financial sentiment analysis)
+transformers>=4.30.0
+torch>=2.0.0
+# Note: For GPU support, install: pip install torch --index-url https://download.pytorch.org/whl/cu118
+
+# TextBlob (basic sentiment)
+textblob>=0.17.0
+
+# Claude/OpenAI
+anthropic>=0.25.0
+openai>=1.0.0
+
+# ============================================
+# VISUALIZATION
+# ============================================
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# ============================================
+# CLI & UI
+# ============================================
+click>=8.1.0
+rich>=13.0.0
+tqdm>=4.65.0
+streamlit>=1.28.0
+
+# ============================================
+# CONFIGURATION & SECURITY
+# ============================================
+python-dotenv>=1.0.0
+keyring>=24.0.0
+cryptography>=41.0.0
+
+# ============================================
+# RSS FEEDS & PARSING
+# ============================================
+feedparser>=6.0.0
+
+# ============================================
+# OPTIONAL DEPENDENCIES
+# ============================================
+# Jupyter support (optional)
+# jupyter>=1.0.0
+# ipykernel>=6.25.0
+
+# Advanced NLP (optional)
+# spacy>=3.6.0
+# bertopic>=0.15.0
+
+# Database (optional - comes with Python)
+# sqlite3 is built-in
+
+# ============================================
+# DEVELOPMENT TOOLS (optional)
+# ============================================
+# pytest>=7.4.0
+# black>=23.7.0
+# flake8>=6.1.0
+# mypy>=1.5.0
+
+# ============================================
+# INSTALLATION NOTES
+# ============================================
+#
+# Minimal install (scraping only):
+#   pip install selenium beautifulsoup4 pandas requests python-dotenv
+#
+# Full install (with AI):
+#   pip install -r requirements.txt
+#
+# GPU support for FinBERT:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu118
+#
+# Development install:
+#   pip install -r requirements.txt pytest black flake8
+#

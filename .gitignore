@@ -1,0 +1,236 @@
+# ============================================
+# SENSITIVE DATA - NEVER COMMIT
+# ============================================
+
+# Environment variables (CRITICAL)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Credentials
+credentials.json
+secrets.json
+config.ini
+*.key
+*.pem
+*.p12
+
+# ============================================
+# PYTHON
+# ============================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# pyenv
+.python-version
+
+# ============================================
+# DATA FILES & DATABASES
+# ============================================
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Large data files
+*.csv
+*.json
+*.xlsx
+*.xls
+financial_crisis_research/
+llm_analysis_output/
+integrated_research/
+topic_analysis/
+hybrid_research_output/
+ft_research_data/
+
+# Scraped content (optional - uncomment if you want to commit datasets)
+# *_dataset.json
+# *_report.json
+
+# ============================================
+# SCRAPING & BROWSER
+# ============================================
+
+# Chrome profile data
+.ft_scraper_profile/
+chrome_profile/
+user_data/
+
+# Screenshots & debugging
+*.png
+*.jpg
+*.jpeg
+*.gif
+login_debug.png
+
+# Checkpoints
+checkpoint*.json
+*.checkpoint
+
+# ============================================
+# LOGS
+# ============================================
+
+# Log files
+*.log
+logs/
+log/
+*.log.*
+
+# ============================================
+# IDE & EDITORS
+# ============================================
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================
+# OS FILES
+# ============================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
+
+# ============================================
+# TEMPORARY FILES
+# ============================================
+
+# Temp files
+temp/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.swo
+*.orig
+
+# ============================================
+# PROJECT SPECIFIC
+# ============================================
+
+# Locked files (unclear purpose, excluding for safety)
+Locked/
+
+# Untitled folders (temp work)
+Untitled Folder/
+Untitled Folder 1/
+
+# Old versions
+*.old
+*_old.py
+*_backup.py
+
+# Notes
+NOTES.md
+TODO.md
+scratch.py
+test_*.py
+
+# ============================================
+# KEEP THESE (explicitly NOT ignored)
+# ============================================
+
+# Keep example files
+!.env.example
+!config.example.py
+!README.md
+!requirements.txt
+!LICENSE
+
+# Keep documentation
+!docs/
+!*.md
+
+# Keep source code
+!*.py
